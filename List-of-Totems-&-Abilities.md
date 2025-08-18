@@ -24,3 +24,12 @@
   <u>PTSD Therapy</u>
 * After killing a mob that is targetting you, gain Regen I for 5s or Regen II if underwater
 </details>
+
+<details>
+  <summary>Bat</summary>
+  
+  <u>Shadow Pulse</u>
+* Press Shift to apply glowing to any mob in a 15 block radius. In night you also gain invisibility while crouching\
+
+**Note:** It applies glowing to players except the one using the ability
+</details>
