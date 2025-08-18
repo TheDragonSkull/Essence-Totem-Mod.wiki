@@ -17,3 +17,10 @@
 * Get Speed II near a playing jukebox
 * Interact with a noteblock to pull ALL the items in a 15 block radius to the top of the noteblock
 </details>
+
+<details>
+  <summary>Axolotl</summary>
+  
+  <u>PTSD Therapy</u>
+* After killing a mob that is targetting you, gain Regen I for 5s or Regen II if underwater
+</details>
