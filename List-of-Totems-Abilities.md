@@ -1,1 +1,8 @@
-| NOMBRE_DEL_MOB | `essence:mob_id` <br> ![icon](images/totems/mob_id.png) | *“Texto de pista tal cual in-game”* | <details><summary>Mostrar</summary><br>**Efecto:** … <br>**Trigger:** … <br>**Duración:** … <br>**Escalado:** … <br>**Límites:** … <br><br></details> | Pasiva | — | No acumula con …; incompatible con … |
+> ⚠️ **Spoiler Warning**  
+> Each Essence Totem in the game already includes a **short description (hint)** that gives you a clue about its ability.  
+> This is meant to encourage players to **experiment and discover** the abilities on their own.  
+>  
+> This page, however, goes into **full detail** about every ability, with exact values, effects, and mechanics.  
+>  
+> If you prefer the mystery and want to enjoy the surprise of discovering abilities while playing, you may want to **stop reading here**.  
+> Otherwise, continue below for the complete breakdown of all Totems and their powers.
