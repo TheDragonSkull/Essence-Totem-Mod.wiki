@@ -12,5 +12,8 @@
 <details>
   <summary>Allay</summary>
   
-  **Ability:** Grants the player the ability to collect nearby dropped items automatically within a small radius.  
+  <u>Selective Retrieval</u>
+* Pick up any item of the same type that's in the offhand at a 15 block radius
+* Get Speed II near a playing jukebox
+* Interact with a noteblock to pull ALL the items in a 15 block radius to the top of the noteblock
 </details>
