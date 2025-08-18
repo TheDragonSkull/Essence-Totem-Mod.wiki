@@ -1,6 +1,6 @@
 ## [Home](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki)
 
-## [Totem of Essence](???)
+## [Totem of Essence](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/Totem-of-Essence)
 
 ## [List of Totems/Abilities](???)
    * [Passive](???)
