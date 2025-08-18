@@ -6,3 +6,7 @@
 >  
 > If you prefer the mystery and want to enjoy the surprise of discovering abilities while playing, you may want to **stop reading here**.  
 > Otherwise, continue below for the complete breakdown of all Totems and their powers.
+
+# PASSIVE MOBS:
+
+<img width="37" height="46" alt="image" src="https://github.com/user-attachments/assets/e6e1120b-3cc1-42c4-9999-496914bfbb39" />
