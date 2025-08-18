@@ -1,1 +1,12 @@
 ![essence_totem_mod_banner_wiki](https://github.com/user-attachments/assets/271572be-c10a-46e6-9ae6-264e7b7f2f95)
+
+<br>
+
+# Essence Totem Mod
+
+This mod adds a totem that lets you collect the essence of the mobs to gain special abilities.
+
+Here you can find all the information about the items, obtaining, advancements and more.
+
+## Download
+
