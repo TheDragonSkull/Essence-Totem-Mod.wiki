@@ -9,4 +9,8 @@
 
 # PASSIVE MOBS:
 
-<img width="16" height="16" alt="allay" src="https://github.com/user-attachments/assets/fc86ee9a-a34a-481b-a4eb-7a4437672aae" />
+<details>
+  <summary>Allay</summary>
+  
+  **Ability:** Grants the player the ability to collect nearby dropped items automatically within a small radius.  
+</details>
