@@ -31,5 +31,5 @@
   <u>Shadow Pulse</u>
 * Press Shift to apply glowing to any mob in a 15 block radius. In night you also gain invisibility while crouching\
 
-**Note:** It applies glowing to players except the one using the ability
+**Notes:** It applies glowing to players except the one using the ability and every player can see the mobs glowing, even if not using the ability themselves
 </details>
