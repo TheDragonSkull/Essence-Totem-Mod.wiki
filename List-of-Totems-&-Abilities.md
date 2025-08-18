@@ -9,4 +9,4 @@
 
 # PASSIVE MOBS:
 
-<img width="37" height="46" alt="image" src="https://github.com/user-attachments/assets/e6e1120b-3cc1-42c4-9999-496914bfbb39" />
+<img width="16" height="16" alt="allay" src="https://github.com/user-attachments/assets/fc86ee9a-a34a-481b-a4eb-7a4437672aae" />
