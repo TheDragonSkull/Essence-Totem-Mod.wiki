@@ -1,0 +1,1 @@
+| NOMBRE_DEL_MOB | `essence:mob_id` <br> ![icon](images/totems/mob_id.png) | *“Texto de pista tal cual in-game”* | <details><summary>Mostrar</summary><br>**Efecto:** … <br>**Trigger:** … <br>**Duración:** … <br>**Escalado:** … <br>**Límites:** … <br><br></details> | Pasiva | — | No acumula con …; incompatible con … |
