@@ -40,6 +40,16 @@
   <u>Sandskipper</u>
 * Immunity to cactus damage
 * Step over 1.5 height blocks without jumping
-* Dash forward while sprinting by pressing the sprint key again [5s Cooldown]
+* Dash forward while already sprinting by pressing the sprint key again [5s Cooldown]
+
+</details>
+
+<details>
+  <summary>Cat</summary>
+  
+  <u>Feline Blessing</u>
+* Creepers flee from the player
+* If crouching while falling, the damage of the fall is reduced by 50%
+* Get a random beneficial effect every time you wake up from sleeping [2 minutes duration]
 
 </details>
