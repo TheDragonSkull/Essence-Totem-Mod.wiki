@@ -69,3 +69,12 @@
   <u>Adaptive Lungs</u>
 * Consume air supply 50% slower while underwater
 </details>
+
+<details>
+  <summary>Cow</summary>
+  
+  <u>Cleanse</u>
+* 1/3 chance of instantly removing a harmful effect when applied
+
+**Notes:** The totem must be equipped when the effect is applied for this to work
+</details>
