@@ -159,4 +159,5 @@
   <u>Feline Grace</u>
 * Creepers flee from the player
 * If crouching while falling, the damage of the fall is reduced by 50%
+* While crouching, any mob will reduce its detection range by 8 blocks
 </details>
