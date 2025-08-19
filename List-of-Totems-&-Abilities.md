@@ -140,7 +140,7 @@
   <summary>Glow Squid</summary>
   
   <u>Hypnotic Glowing</u>
-* When melee attacked, 1/3 chance of throwing glowing ink at the attacker, giving him the glow effect for 5 seconds; if underwater, you will also be propelled in the opposite direction of the attacker
+* When melee attacked, 1/3 chance of throwing glowing ink at the attacker, giving him the glow effect for 5 seconds; if underwater, you will also be propelled away from the attacker
 * When underwater, make all passive water mobs within a 10 block radius follow you [Including Axolotls]
 
 **Notes:** All the mobs following a player will emit glowing particles
