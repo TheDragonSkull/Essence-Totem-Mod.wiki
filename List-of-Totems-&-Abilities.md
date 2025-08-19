@@ -29,7 +29,18 @@
   <summary>Bat</summary>
   
   <u>Shadow Pulse</u>
-* Press Shift to apply glowing to any mob in a 15 block radius. In night you also gain invisibility while crouching\
+* Press Shift to apply glowing to any mob in a 15 block radius. In night you also gain invisibility while crouching
+
+**Notes:** It applies glowing to players except the one using the ability and every player can see the mobs glowing, even if not using the ability themselves
+</details>
+
+<details>
+  <summary>Camel</summary>
+  
+  <u>Sandskipper</u>
+* Immunity to cactus damage
+* Step over 1.5 height blocks without jumping
+* Dash forward while sprinting by pressing the sprint key again [5s Cooldown]
 
 **Notes:** It applies glowing to players except the one using the ability and every player can see the mobs glowing, even if not using the ability themselves
 </details>
