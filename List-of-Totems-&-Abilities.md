@@ -106,3 +106,32 @@
 * At night, 25% chance of doubling the loot obtained by killing mobs
 * Be able to walk over powder snow blocks
 </details>
+
+<details>
+  <summary>Temperate Frog</summary>
+  
+  <u>Amphibian Spirit of Resilience</u>
+* Jump higher if not sprinting
+* Immune to fall damage under 5 block height
+* Immune to poison
+</details>
+
+<details>
+  <summary>Cold Frog</summary>
+  
+  <u>Amphibian Spirit of Tundra</u>
+* Jump higher if not sprinting
+* Immune to fall damage under 5 block height
+* Immune to freezing
+</details>
+
+<details>
+  <summary>Warm Frog</summary>
+  
+  <u>Amphibian Spirit of the Dunes</u>
+* Jump higher if not sprinting
+* Immune to fall damage under 5 block height
+* Immune to slowness
+
+**Notes:** Slowness effect will be removed if applied before the totem was equipped
+</details>
