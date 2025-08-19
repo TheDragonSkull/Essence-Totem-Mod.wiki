@@ -78,3 +78,11 @@
 
 **Notes:** The totem must be equipped when the effect is applied for this to work
 </details>
+
+<details>
+  <summary>Donkey</summary>
+  
+  <u>Burden Bearer</u>
+* 1/3 chance of performing a horse kick when attacked from behind
+* When sprinting for 3 or more seconds straight, get a permanent Jump Boost II effect until stopping
+</details>
