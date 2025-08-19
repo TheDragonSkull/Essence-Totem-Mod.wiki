@@ -87,3 +87,22 @@
 * Place a chest or a shulker box to instantly transfer inside it any item that's on the ground within 5 block radius from it
 * Put a shulker box on the offhand to transfer inside it any item you pick up from the ground
 </details>
+
+<details>
+  <summary>Fox</summary>
+  
+  <u>Twilight Scavenger</u>
+* No movement penalty when inside cobwebs or sweet berry bushes
+* Immunity to the sweet berry bush damage
+* At night, 25% chance of doubling the loot obtained by killing mobs
+</details>
+
+<details>
+  <summary>Snow Fox</summary>
+  
+  <u>Snow Twilight Scavenger</u>
+* No movement penalty when inside cobwebs or sweet berry bushes
+* Immunity to the sweet berry bush damage
+* At night, 25% chance of doubling the loot obtained by killing mobs
+* Be able to walk over powder snow blocks
+</details>
