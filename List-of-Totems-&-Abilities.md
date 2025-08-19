@@ -51,7 +51,6 @@
 * Creepers flee from the player
 * If crouching while falling, the damage of the fall is reduced by 50%
 * Get a random beneficial effect every time you wake up from sleeping [2 minutes duration]
-
 </details>
 
 <details>
@@ -144,4 +143,20 @@
 * When underwater, make all passive water mobs within a 10 block radius follow you [Including Axolotls]
 
 **Notes:** All the mobs following a player will emit glowing particles
+</details>
+
+<details>
+  <summary>Horse</summary>
+  
+  <u>Power Leap</u>
+* 1/3 chance of performing a horse kick when attacked from behind
+* When sprinting for 3 or more seconds straight, get a permanent Jump Boost II effect until you stop
+</details>
+
+<details>
+  <summary>Ocelot</summary>
+  
+  <u>Feline Grace</u>
+* Creepers flee from the player
+* If crouching while falling, the damage of the fall is reduced by 50%
 </details>
