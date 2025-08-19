@@ -84,6 +84,6 @@
   
   <u>Burden Bearer</u>
 * 1/3 chance of performing a horse kick when attacked from behind
-* Place a chest or a shulker box to instantly put inside it any item that's on the ground within 5 block radius from it
+* Place a chest or a shulker box to instantly transfer inside it any item that's on the ground within 5 block radius from it
 * Put a shulker box on the offhand to transfer inside it any item you pick up from the ground
 </details>
