@@ -62,3 +62,10 @@
 
 **Notes:** The falling speed is the same as chickens
 </details>
+
+<details>
+  <summary>Cod</summary>
+  
+  <u>Adaptive Lungs</u>
+* Consume air supply 50% slower while underwater
+</details>
