@@ -53,3 +53,12 @@
 * Get a random beneficial effect every time you wake up from sleeping [2 minutes duration]
 
 </details>
+
+<details>
+  <summary>Chicken</summary>
+  
+  <u>Feathered Fiend</u>
+* Basically permanent slow falling
+
+**Notes:** The falling speed is the same as chickens
+</details>
