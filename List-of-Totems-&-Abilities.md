@@ -161,3 +161,11 @@
 * If crouching while falling, the damage of the fall is reduced by 50%
 * While crouching, any mob will reduce its detection range by 8 blocks
 </details>
+
+<details>
+  <summary>Parrot</summary>
+  
+  <u>Featherlight</u>
+* Pressure plates and tripwire hooks won't trigger when stepping over
+* Jump again while in the air to perform a double jump
+</details>
