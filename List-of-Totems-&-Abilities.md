@@ -42,5 +42,4 @@
 * Step over 1.5 height blocks without jumping
 * Dash forward while sprinting by pressing the sprint key again [5s Cooldown]
 
-**Notes:** It applies glowing to players except the one using the ability and every player can see the mobs glowing, even if not using the ability themselves
 </details>
