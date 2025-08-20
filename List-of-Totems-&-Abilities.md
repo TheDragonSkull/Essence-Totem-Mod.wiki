@@ -188,3 +188,28 @@
 
 **Notes:** While wearing this totem, have a 1% chance of transforming it to the Killer Bunny totem by killing any mob
 </details>
+
+<details>
+  <summary>Tadpole</summary>
+  
+  <u>Slimy Snack</u>
+* Consume a slimeball (right click) to get a random beneficial effect based if you are on land or in water [20s cooldown]
+
+**Notes:** The effect pools are:
+  <details>
+    <summary><u>Land</u></summary>
+* Damage Resistance
+* Movement Speed
+* Absorption
+* Regeneration
+* Instant Health
+  </details>
+
+  <details>
+    <summary><u>Water</u></summary>
+* Regeneration
+* Instant Health
+* Water Breathing
+* Dolphins Grace
+  </details>
+</details>
