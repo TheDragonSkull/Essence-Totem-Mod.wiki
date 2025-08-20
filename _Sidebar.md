@@ -4,8 +4,8 @@
 
 ## [List of Totems/Abilities](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/List-of-Totems-&-Abilities)
    * [Passive](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/List-of-Totems-&-Abilities#passive-mobs)
+   * [Neutral](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/List-of-Totems-&-Abilities#neutral-mobs)
    * [Hostile](???)
-   * [Neutral](???)
    * [Special](???)
    * [Bosses](???)
    * [Non Mob](???)
