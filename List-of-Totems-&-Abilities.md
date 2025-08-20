@@ -169,3 +169,12 @@
 * Pressure plates and tripwire hooks won't trigger when stepping over
 * Jump again while in the air to perform a double jump
 </details>
+
+<details>
+  <summary>Pig</summary>
+  
+  <u>Cast-Iron Stomach</u>
+* No harmful side effects (like poison or hunger) from eating food
+
+**Notes:** When wearing this totem, if struck by a lightning bolt, it will transform into the Zombified Piglin totem
+</details>
