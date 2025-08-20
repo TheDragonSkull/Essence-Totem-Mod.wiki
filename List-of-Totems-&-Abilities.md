@@ -309,8 +309,17 @@
   <summary>Villager</summary>
   
   <u>Scent of the Money</u>
-* Be able to detect any emerald-related blocks within a 20 block radius [Emerald Block, Emerald Ore and Deepslate Emerald Ore]
-* If a block is in range, every 3 seconds a sound will play, with its pitch changing depending on your distance to the block
+* Be able to detect any emerald-related blocks within a 20 block radius
+* If a valid block is in range, every 3 seconds a sound will play, with its pitch changing depending on your distance to the block
+
+  <details>
+    <summary><u>Blocks</u></summary>
+
+    * Emerald Block
+    * Emerald Ore
+    * Deepslate Emerald Ore
+
+  </details>
 
 **Notes:** While this totem is equipped, a villager nose will be rendered on the player
 </details>
