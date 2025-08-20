@@ -35,5 +35,3 @@ No additional action is required, the effect will remain active as long as the T
 - **Special Conditions** → Some mobs require unique circumstances before their essence can be captured.  
   These conditions are explained in the respective [Totem/Ability](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/List-of-Totems-&-Abilities) section, and an in-game message will notify the player if extra steps are needed.  
 - **Transformation** → Certain Totems may evolve or transform into a different Totem under special conditions, unlocking new mobs and abilities.  
-
-This system allows each Essence Totem to feel unique and encourages players to experiment in order to discover every hidden power.
