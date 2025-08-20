@@ -200,5 +200,5 @@
   <summary>Sheep</summary>
   
   <u>Wooly Shield</u>
-* 1/3 chance of blocking melee, ranged, cactus or fall damage
+* 1/3 chance of taking 50% less damage from: melee, ranged, cactus or fall damage
 </details>
