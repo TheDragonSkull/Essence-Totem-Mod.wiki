@@ -189,7 +189,7 @@
 * Permanent Jump Boost (not the effect)
 * 10% chance of finding carrots, beetroots or potatoes from breaking grass and tall grass
 
-**[TRANSFORM]** While wearing this totem, have a 1% chance of transforming it to the Killer Bunny totem by killing any mob
+**[TRANSFORM]** While wearing this totem, have a 1% chance of transforming it into the Killer Bunny totem by killing any mob
 </details>
 
 <details>
