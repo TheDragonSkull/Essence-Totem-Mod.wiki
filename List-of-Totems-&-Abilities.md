@@ -158,7 +158,7 @@
   
   <u>Feline Grace</u>
 * Creepers flee from the player
-* If crouching while falling, the damage of the fall is reduced by 50%
+* While crouching in a fall, you take 50% less damage
 * While crouching, any mob will reduce its detection range by 8 blocks
 </details>
 
@@ -176,5 +176,15 @@
   <u>Cast-Iron Stomach</u>
 * No harmful side effects (like poison or hunger) from eating food
 
-**Notes:** When wearing this totem, if struck by a lightning bolt, it will transform into the Zombified Piglin totem
+**Notes:** While wearing this totem, if struck by a lightning bolt, it will transform into the Zombified Piglin totem
+</details>
+
+<details>
+  <summary>Rabbit</summary>
+  
+  <u>Forager's Spring</u>
+* Permanent Jump Boost (not the effect)
+* 10% chance of finding carrots, beetroots or potatoes from breaking grass and tall grass
+
+**Notes:** While wearing this totem, have a 1% chance of transforming it to the Killer Bunny totem by killing any mob
 </details>
