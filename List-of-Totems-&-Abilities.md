@@ -153,7 +153,7 @@
 * When sprinting for 3 or more seconds straight, get a permanent Jump Boost II effect until you stop
 
 **[TRANSFORM]** While wearing this totem, have a 5% chance of transforming it to the Zombie Horse totem by being hit by a zombie-like mob\
-**[TRANSFORM]** While wearing this totem, if struck by a lightning bolt, it will transform into the Zombified Piglin totem
+**[TRANSFORM]** While wearing this totem, if struck by a lightning bolt, it will transform into the Skeleton Horse totem
 </details>
 
 <details>
