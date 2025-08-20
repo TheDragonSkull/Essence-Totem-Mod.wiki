@@ -259,3 +259,29 @@
 * 50% damage reduction from any fire source
 * Improved movement and visibility while under lava (reduced red fog)
 </details>
+
+<details>
+  <summary>Tadpole</summary>
+  
+  <u>Slimy Snack</u>
+* Consume a slimeball (right click) to get a random beneficial effect based on if you are on land or in water [20s cooldown]
+
+  <details>
+    <summary><u>Land</u></summary>
+
+    * Damage Resistance
+    * Movement Speed
+    * Absorption
+    * Regeneration
+    * Instant Health
+  </details>
+
+  <details>
+    <summary><u>Water</u></summary>
+
+    * Regeneration
+    * Instant Health
+    * Water Breathing
+    * Dolphins Grace
+  </details>
+</details>
