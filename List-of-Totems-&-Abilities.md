@@ -139,7 +139,7 @@
   <summary>Glow Squid</summary>
   
   <u>Hypnotic Glowing</u>
-* When melee attacked, 1/3 chance of throwing glowing ink at the attacker, giving him the glow effect for 5 seconds; if underwater, you will also be propelled away from the attacker
+* When hit by a melee attack, 1/3 chance of throwing glowing ink at the attacker, giving him the glow effect for 5 seconds; if underwater, you will also be propelled away from the attacker
 * When underwater, make all passive water mobs within a 10 block radius follow you [Including Axolotls]
 
 **Notes:** All the mobs following a player will emit glowing particles
@@ -249,5 +249,13 @@
   <summary>Squid</summary>
   
   <u>Ink Escape</u>
-* When melee attacked, 1/3 chance of throwing squid ink at the attacker, giving him the slowness effect for 5 seconds; if underwater, you will also be propelled away from the attacker
+* When hit by a melee attack, 1/3 chance of throwing squid ink at the attacker, giving him the slowness effect for 5 seconds; if underwater, you will also be propelled away from the attacker
+</details>
+
+<details>
+  <summary>Strider</summary>
+  
+  <u>Lava Core</u>
+* 50% damage reduction from any fire source
+* Improved movement and visibility while under lava (reduced red fog)
 </details>
