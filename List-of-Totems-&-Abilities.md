@@ -288,3 +288,29 @@
     * Dolphins Grace
   </details>
 </details>
+
+<details>
+  <summary>Tropical Fish</summary>
+  
+  <u>Clear Waters</u>
+* Improved underwater visibility (reduced blue fog)
+</details>
+
+<details>
+  <summary>Turtle</summary>
+  
+  <u>Rear Shield</u>
+* Completely block all incoming damage from behind
+
+**Notes:** The damage source must be an entity
+</details>
+
+<details>
+  <summary>Villager</summary>
+  
+  <u>Scent of the Money</u>
+* Be able to detect any emerald-related blocks within a 20 block radius [Emerald Block, Emerald Ore and Deepslate Emerald Ore]
+* If a block is in range, every 3 seconds a sound will play, with its pitch changing depending on your distance to the block
+
+**Notes:** While this totem is equipped, a villager nose will be rendered on the player
+</details>
