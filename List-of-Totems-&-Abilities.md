@@ -323,3 +323,5 @@
 
 **Notes:** While this totem is equipped, a villager nose will be rendered on the player
 </details>
+
+# NEUTRAL MOBS:
