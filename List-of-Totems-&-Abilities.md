@@ -151,6 +151,9 @@
   <u>Power Leap</u>
 * 1/3 chance of performing a horse kick when attacked from behind
 * When sprinting for 3 or more seconds straight, get a permanent Jump Boost II effect until you stop
+
+**[TRANSFORM]** While wearing this totem, have a 5% chance of transforming it to the Zombie Horse totem by being hit by a zombie-like mob
+**[TRANSFORM]** While wearing this totem, if struck by a lightning bolt, it will transform into the Zombified Piglin totem
 </details>
 
 <details>
@@ -176,7 +179,7 @@
   <u>Cast-Iron Stomach</u>
 * No harmful side effects (like poison or hunger) from eating food
 
-**Notes:** While wearing this totem, if struck by a lightning bolt, it will transform into the Zombified Piglin totem
+**[TRANSFORM]** While wearing this totem, if struck by a lightning bolt, it will transform into the Zombified Piglin totem
 </details>
 
 <details>
@@ -186,7 +189,7 @@
 * Permanent Jump Boost (not the effect)
 * 10% chance of finding carrots, beetroots or potatoes from breaking grass and tall grass
 
-**Notes:** While wearing this totem, have a 1% chance of transforming it to the Killer Bunny totem by killing any mob
+**[TRANSFORM]** While wearing this totem, have a 1% chance of transforming it to the Killer Bunny totem by killing any mob
 </details>
 
 <details>
