@@ -188,3 +188,17 @@
 
 **Notes:** While wearing this totem, have a 1% chance of transforming it to the Killer Bunny totem by killing any mob
 </details>
+
+<details>
+  <summary>Salmon</summary>
+  
+  <u>Underwater Momentum</u>
+* Increase swimming speed
+</details>
+
+<details>
+  <summary>Sheep</summary>
+  
+  <u>Wooly Shield</u>
+* 1/3 chance of blocking melee, ranged, cactus or fall damage
+</details>
