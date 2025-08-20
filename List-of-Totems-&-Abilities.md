@@ -244,3 +244,10 @@
   * Bone -> Bone Block  
   </details>
 </details>
+
+<details>
+  <summary>Squid</summary>
+  
+  <u>Ink Escape</u>
+* When melee attacked, 1/3 chance of throwing squid ink at the attacker, giving him the slowness effect for 5 seconds; if underwater, you will also be propelled away from the attacker
+</details>
