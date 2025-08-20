@@ -202,3 +202,45 @@
   <u>Wooly Shield</u>
 * 1/3 chance of taking 50% less damage from: melee, ranged, cactus or fall damage
 </details>
+
+<details>
+  <summary>Sniffer</summary>
+  
+  <u>Scent Tracking</u>
+* When holding a specific item in the offhand, the totem allows you to “smell” related blocks within a 30-block radius. 
+* The searched block depends on the offhand item you’re holding (see full list below)
+* Every 5 seconds, a sound cue will play to indicate how close you are to the tracked block:
+
+  * 30–20 blocks away → Sniffer Searching sound
+  * 20–10 blocks away → Sniffer Scenting sound
+  * 10–0 blocks away → Sniffer Sniffing sound
+
+* While within 30 blocks of a tracked block, you gain Haste, scaling with proximity:
+
+  * 30–20 blocks → Haste I
+  * 20–10 blocks → Haste II
+  * 10–0 blocks → Haste III
+
+
+<details>
+    <summary><u>Offhand item -> searched block</u></summary>
+
+  * Coal -> Coal Ore / Deepslate Coal Ore  
+  * Copper Ingot -> Copper Ore / Deepslate Copper Ore  
+  * Iron Ingot -> Iron Ore / Deepslate Iron Ore  
+  * Gold Ingot -> Gold Ore / Deepslate Gold Ore / Gold Block / Nether Gold Ore  
+  * Redstone -> Redstone Ore / Deepslate Redstone Ore  
+  * Amethyst Shard -> Budding Amethyst / Amethyst Block  
+  * Emerald -> Emerald Ore / Deepslate Emerald Ore  
+  * Diamond -> Diamond Ore / Deepslate Diamond Ore  
+  * Lapis Lazuli -> Lapis Ore / Deepslate Lapis Ore  
+  * Quartz -> Nether Quartz Ore  
+  * Netherite Scrap -> Ancient Debris  
+  * Flint -> Suspicious Gravel / Gravel  
+  * Clay Ball -> Clay  
+  * Glowstone Dust -> Glowstone  
+  * Nether Wart -> Nether Wart  
+  * Honeycomb -> Bee Nest  
+  * Bone -> Bone Block  
+  </details>
+</details>
