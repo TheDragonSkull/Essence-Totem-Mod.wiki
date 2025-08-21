@@ -335,6 +335,15 @@
 </details>
 
 <details>
+  <summary>Cave Spider</summary>
+  
+  <u>Poisonous Wall-Crawler</u>
+* No movement penalty when inside cobwebs
+* 1/5 chance of inflicting poison for 5s when attacking with the empty hand
+* Be able to climb walls as if they were a ladder
+</details>
+
+<details>
   <summary>Dolphin</summary>
   
   <u>Wave Rider</u>
