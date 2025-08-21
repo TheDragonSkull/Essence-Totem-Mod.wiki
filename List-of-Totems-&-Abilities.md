@@ -345,6 +345,15 @@
 </details>
 
 <details>
+  <summary>Enderman</summary>
+  
+  <u>Blink Instinct</u>
+* Instantly teleport to a nearby location before being hit by a projectile, avoiding all the damage
+
+**Notes:** If no near valid blocks are available for the teleport, you will be teleported to the same block you are in at that moment
+</details>
+
+<details>
   <summary>Goat</summary>
   
   <u>Ram Charge</u>
