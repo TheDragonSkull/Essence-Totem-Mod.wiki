@@ -348,7 +348,7 @@
   <summary>Goat</summary>
   
   <u>Ram Charge</u>
-* Sprint and tackle a mob/player to apply damage and knockback based on they speed you have at that moment
+* Sprint and tackle a mob/player to apply damage and knockback based on the speed you have at that moment
 
-**Notes:** There is no cooldown for the ram attack so you can chain tackles to the same mob
+**Notes:** There is no cooldown for the ram attack, so you can chain tackles to the same mob
 </details>
