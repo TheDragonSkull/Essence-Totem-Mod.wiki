@@ -386,4 +386,18 @@
 * Consume bamboo (right click) to recover half a heart
 * Gain the strength effect for 5s when hit by a mob/player
 * Gain the absortion effect for 5s when eating vegetables (list below)
+
+  <details>
+    <summary><u>Vegetables</u></summary>
+
+    * Potato
+    * Baked Potato
+    * Beetroot
+    * Beetroot Soup
+    * Carrot
+    * Golden Carrot
+    * Dried Kelp
+
+  </details>
+
 </details>
