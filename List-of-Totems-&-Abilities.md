@@ -376,5 +376,5 @@
   
   <u>Caravan Aura</u>
 * Every 5 seconds, spit at the closest enemy that is targetting you; the spit deals one heart damage
-* Any passive land mob within a 5 block radius will follow you 
+* When on land, make all passive land mobs within a 5 block radius follow you
 </details>
