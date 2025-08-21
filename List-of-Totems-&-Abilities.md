@@ -370,3 +370,10 @@
 
 **Notes:** There is no cooldown for the ram attack, so you can chain tackles to the same mob
 </details>
+
+<details>
+  <summary>Llama</summary>
+  
+  <u>Spit Happens</u>
+* Every 5 seconds, spit at the closest enemy that is targetting you; the spit deals one heart damage
+</details>
