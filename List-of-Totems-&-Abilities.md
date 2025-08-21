@@ -343,3 +343,12 @@
 
 **Notes:** There is no cooldown for the spin speed boost so you can chain boosts
 </details>
+
+<details>
+  <summary>Goat</summary>
+  
+  <u>Ram Charge</u>
+* Sprint and tackle a mob/player to apply damage and knockback based on they speed you have at that moment
+
+**Notes:** There is no cooldown for the ram attack so you can chain tackles to the same mob
+</details>
