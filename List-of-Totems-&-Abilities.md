@@ -378,3 +378,12 @@
 * Every 5 seconds, spit at the closest enemy that is targetting you; the spit deals one heart damage
 * When on land, make all passive land mobs within a 5 block radius follow you
 </details>
+
+<details>
+  <summary>Panda</summary>
+  
+  <u>Temperamental Behavior</u>
+* Consume bamboo (right click) to recover half a heart
+* Gain the strength effect for 5s when hit by a mob/player
+* Gain the absortion effect for 5s when eating vegetables (list below)
+</details>
