@@ -340,4 +340,6 @@
   <u>Wave Rider</u>
 * Increased swimming speed
 * Get a swimming speed boost and spin by swimming close to an aquatic mob; if you swim into the mob, it will take damage, but that will cancel the boost
+
+**Notes:** There is no cooldown for the spin speed boost so you can chain boosts
 </details>
