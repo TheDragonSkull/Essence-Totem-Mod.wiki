@@ -196,7 +196,7 @@
   <summary>Salmon</summary>
   
   <u>Underwater Momentum</u>
-* Increase swimming speed
+* Increased swimming speed
 </details>
 
 <details>
@@ -325,3 +325,19 @@
 </details>
 
 # NEUTRAL MOBS:
+
+<details>
+  <summary>Bee</summary>
+  
+  <u>Stinger Reflex</u>
+* Bees will no longer target you when they are angry
+* When attacked from behind (melee), sting and poison the attacker for 3s
+</details>
+
+<details>
+  <summary>Dolphin</summary>
+  
+  <u>Wave Rider</u>
+* Increased swimming speed
+* Get a swimming speed boost and spin by swimming close to an aquatic mob; if you swim into the mob, it will take damage, but that will cancel the boost
+</details>
