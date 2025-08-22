@@ -22,7 +22,7 @@
   <summary>Axolotl</summary>
   
   <u>PTSD Therapy</u>
-* After killing a mob that is targetting you, gain Regen I for 5s or Regen II if underwater
+* After killing a mob that is targeting you, gain Regen I for 5s or Regen II if underwater
 </details>
 
 <details>
@@ -48,7 +48,7 @@
   <summary>Cat</summary>
   
   <u>Feline Blessing</u>
-* Creepers flee from the player
+* Creepers run away from you
 * If crouching while falling, the damage of the fall is reduced by 50%
 * Get a random beneficial effect every time you wake up from sleeping [2 minutes duration]
 </details>
@@ -366,7 +366,7 @@
   <summary>Llama</summary>
   
   <u>Caravan Aura</u>
-* Every 5 seconds, spit at the closest enemy that is targetting you; the spit deals one heart damage
+* Every 5 seconds, spit at the closest enemy that is targeting you; the spit deals one heart damage
 * When on land, make all passive land mobs within a 5 block radius follow you
 </details>
 
@@ -483,6 +483,26 @@
   
   <u>Poisonous Wall-Crawler</u>
 * No movement penalty when inside cobwebs
-* 1/5 chance of inflicting poison for 5s when attacking with the empty hand
 * Be able to climb walls as if they were a ladder
+* 1/5 chance of inflicting poison for 5s when attacking with the empty hand
 </details>
+
+<details>
+  <summary>Wolf</summary>
+  
+  <u>Pack Instinct</u>
+* Skeletons run away from you
+* When hit by a mob/player, have a 1/8 chance of summoning 2 wolves behind you targeting the attacker; the wolves will despawn after killing the target or in 60 seconds
+</details>
+
+<details>
+  <summary>Zombified Piglin</summary>
+  
+  <u>Hell's wrath</u>
+* Immunity to lightning strikes damage
+* When hit by a mob/player, have a 10% chance of summoning a zombified piglin near the attacker that will target him
+
+**Notes:** A visual lightning bolt will strike when the zombified piglin is summoned
+</details>
+
+# HOSTILE MOBS:
