@@ -401,3 +401,53 @@
   </details>
 
 </details>
+
+<details>
+  <summary>Piglin</summary>
+  
+  <u>Lust for Gold</u>
+* Gain a 1.1x damage multiplier for every unique gold-related item in your inventory (list below)
+* Gain +1 level of the Luck effect for every 5 unique gold-related items in your inventory (list below)
+
+**Notes:** The Luck effect will be permanent as long as you have the items in the inventory
+
+  <details>
+    <summary><u>Gold-Related Items:</u></summary>
+
+* Materials
+    * Raw Gold
+    * Gold Ingot
+    * Gold Nugget
+* Food
+    * Golden Carrot
+    * Glistering Melon Slice
+* Utility
+    * Clock
+    * Bell
+    * Powered Rail
+    * Light Weighted Pressure Plate
+* Blocks
+    * Gold Block
+    * Raw Gold Block
+    * Gold Ore
+    * Deepslate Gold Ore
+    * Nether Gold Ore
+    * Gilded Blackstone
+* Special
+    * Golden Apple
+    * Enchanted Golden Apple
+* Gear
+    * Golden Sword
+    * Golden Pickaxe
+    * Golden Axe
+    * Golden Hoe
+    * Golden Shovel
+    * Golden Helmet
+    * Golden Chestplate
+    * Golden Leggings
+    * Golden Boots
+    * Golden Horse Armor
+
+  </details>
+
+</details>
