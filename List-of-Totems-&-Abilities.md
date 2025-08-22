@@ -452,7 +452,7 @@
   <u>Arctic Endurance</u>
 * Immunity to freezing
 * 25% chance of inflicting knockback when melee attacking a mob/player
-* Gain the Damage Resistance I effect whenever you are at any snowy biome (list below)
+* Gain the Damage Resistance I effect as long as you are at any snowy biome (list below)
   <details>
     <summary><u>Snowy Biomes:</u></summary>
 
