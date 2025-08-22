@@ -442,6 +442,6 @@
 
   </details>
 
-**Notes:** The Luck effect will be permanent as long as you have the items in the inventory
+**Notes:** The Luck effect will be permanent as long as you have the items in the inventory and equipped items as armor will count for the total
 
 </details>
