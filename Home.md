@@ -6,7 +6,7 @@
 
 This mod adds a totem that lets you collect the essence of the mobs to gain special abilities.
 
-Here you can find all the information about the items, obtaining, advancements and more.
+Here you can find all the information about the totem, obtaining, advancements and more.
 
 ## Download
 
