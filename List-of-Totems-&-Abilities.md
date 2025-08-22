@@ -120,8 +120,8 @@
   
   <u>Amphibian Spirit of Tundra</u>
 * Jump higher if not sprinting
-* Immune to fall damage under 5 block height
-* Immune to freezing
+* Immunity to fall damage under 5 block height
+* Immunity to freezing
 </details>
 
 <details>
@@ -442,6 +442,32 @@
 
   </details>
 
-**Notes:** The Luck effect will be permanent as long as you have the items in the inventory and equipped items as armor will count for the total
+**Notes:** The Luck effect will be permanent as long as you have the items in the inventory and equipped items such as gold armor will count for the total
+
+</details>
+
+<details>
+  <summary>Polar Bear</summary>
+  
+  <u>Arctic Endurance</u>
+* Immunity to freezing
+* 25% chance of inflicting knockback when melee attacking a mob/player
+* Gain the Damage Resistance I effect whenever you are at any snowy biome (list below)
+  <details>
+    <summary><u>Snowy Biomes:</u></summary>
+
+    * Frozen Ocean
+    * Deep Frozen Ocean  
+    * Jagged Peaks  
+    * Frozen Peaks  
+    * Grove  
+    * Snowy Slopes  
+    * Snowy Taiga  
+    * Frozen River  
+    * Snowy Beach  
+    * Snowy Plains  
+    * Ice Spikes  
+
+  </details>
 
 </details>
