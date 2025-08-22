@@ -267,7 +267,7 @@
   <summary>Tadpole</summary>
   
   <u>Slimy Snack</u>
-* Consume a slimeball (right click) to get a random beneficial effect based on if you are on land or in water [20s cooldown]
+* Consume a slimeball (right-click) to get a random beneficial effect based on if you are on land or in water [20s cooldown]
 
   <details>
     <summary><u>Land</u></summary>
@@ -383,9 +383,9 @@
   <summary>Panda</summary>
   
   <u>Temperamental Behavior</u>
-* Consume bamboo (right click) to recover half a heart
+* Consume bamboo (right-click) to recover half a heart
 * Gain the strength effect for 5s when hit by a mob/player
-* Gain the absortion effect for 5s when eating vegetables (list below)
+* Gain the absorption effect for 5s when eating vegetables (list below)
 
   <details>
     <summary><u>Vegetables</u></summary>
