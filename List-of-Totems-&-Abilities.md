@@ -473,7 +473,7 @@
 <details>
   <summary>Spider</summary>
   
-  <u>Poisonous Wall-Crawler</u>
+  <u>Wall-Crawler</u>
 * No movement penalty when inside cobwebs
 * Be able to climb walls as if they were a ladder
 </details>
