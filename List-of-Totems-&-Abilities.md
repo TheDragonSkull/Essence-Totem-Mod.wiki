@@ -476,5 +476,5 @@
   <summary>Pufferfish</summary>
   
   <u>Toxic Touch</u>
-* 1/3 chance of inflicting Poison II effect and knockback when touching a mob/player with the body (hitbox collision)
+* 1/3 chance of inflicting Poison II effect for 3s and knockback when touching a mob/player with the body (hitbox collision)
 </details>
