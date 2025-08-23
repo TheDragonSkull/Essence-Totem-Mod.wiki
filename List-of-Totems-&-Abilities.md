@@ -540,6 +540,6 @@
   
   <u>Dimensional Call</u>
 * Endermites will no longer target you
-* 1/8 chance of calling 2 endermites to help you, targeting the attacker when receiving damage
+* 1/8 chance of calling 2 endermites to help you when receiving damage, targeting the attacker
 </details>
 
