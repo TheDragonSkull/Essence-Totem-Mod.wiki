@@ -521,7 +521,7 @@
   <summary>Creeper</summary>
   
   <u>Explosive Retaliation</u>
-* 1/3 chance of exploding when receiving melee damage [2s cooldown]
+* When melee attacked, have a 1/3 chance of exploding [2s cooldown]
 
 **Notes:** The explosion should not break any solid block and won't damage you
 </details>
@@ -540,6 +540,15 @@
   
   <u>Dimensional Call</u>
 * Endermites will no longer target you
-* 1/8 chance of calling 2 endermites to help you when receiving damage, targeting the attacker
+* When attacked, have a 1/8 chance of calling 2 endermites to help you, targeting the attacker
+</details>
+
+<details>
+  <summary>Evoker</summary>
+  
+  <u>Wicked Covenant</u>
+* Vexes and Ravagers will no longer target you
+* If hit by a melee attack, you have a 1/6 chance of summoning a Vex targeting the attacker  
+* If hit by a ranged attack, you have a 1/3 chance of summoning Evoker Fangs at the attacker’s feet
 </details>
 
