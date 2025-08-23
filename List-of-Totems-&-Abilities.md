@@ -484,7 +484,7 @@
   <u>Poisonous Wall-Crawler</u>
 * No movement penalty when inside cobwebs
 * Be able to climb walls as if they were a ladder
-* 1/5 chance of inflicting poison for 5s when attacking with the empty hand
+* 20% chance of inflicting poison for 5s when attacking with the empty hand
 </details>
 
 <details>
@@ -506,3 +506,22 @@
 </details>
 
 # HOSTILE MOBS:
+
+<details>
+  <summary>Blaze</summary>
+  
+  <u>Infernal Drift</u>
+* Crouch while in the air to start levitating upwards
+* Have a 20% chance of setting on fire a mob/player for 5s when attacking with the empty hand
+
+**Notes:** You cannot move while levitating
+</details>
+
+<details>
+  <summary>Creeper</summary>
+  
+  <u>Explosive Retaliation</u>
+* 1/3 chance of exploding when receiving melee damage [2s cooldown]
+
+**Notes:** The explosion should not break any solid blocks and won't damage you
+</details>
