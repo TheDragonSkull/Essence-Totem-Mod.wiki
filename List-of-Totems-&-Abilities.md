@@ -523,5 +523,23 @@
   <u>Explosive Retaliation</u>
 * 1/3 chance of exploding when receiving melee damage [2s cooldown]
 
-**Notes:** The explosion should not break any solid blocks and won't damage you
+**Notes:** The explosion should not break any solid block and won't damage you
 </details>
+
+<details>
+  <summary>Drowned</summary>
+  
+  <u>Abyssal Salvation</u>
+* Prevent death from drowning or suffocating
+
+**Notes:** You will take damage but never die, always staying at 1 heart 
+</details>
+
+<details>
+  <summary>Endermite</summary>
+  
+  <u>Dimensional Call</u>
+* Endermites will no longer target you
+* 1/8 chance of calling 2 endermites to help you, targeting the attacker when receiving damage
+</details>
+
