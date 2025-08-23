@@ -552,3 +552,10 @@
 * If hit by a ranged attack, you have a 1/3 chance of summoning Evoker Fangs at the attacker’s feet
 </details>
 
+<details>
+  <summary>Ghast</summary>
+  
+  <u>Sorrow Flame</u>
+* If hit by a ranged attack, you have a 1/3 chance of shooting a Large Fireball at the attacker and getting the Regen effect for 10s
+</details>
+
