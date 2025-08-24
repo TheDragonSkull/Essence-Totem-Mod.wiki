@@ -583,7 +583,7 @@
   
   <u>Scorched Salvation</u>
 * Prevent starvation
-* If you die by a fire-ralated cause, revive with half a heart, but the essence of the totem will be consumed
+* If you die by a fire-ralated cause, revive with half a heart and get 20s of the Fire Resistance effect, but the essence of the totem will be consumed
 
 **Notes:** Your hunger will still decrease, but it will never drop below 1 shank
 </details>
