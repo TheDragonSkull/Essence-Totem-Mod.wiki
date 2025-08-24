@@ -598,3 +598,14 @@
 **Notes:** The distance of every bounce depends on the initial heaight from where you fell
 </details>
 
+<details>
+  <summary>Phantom</summary>
+  
+  <u>Twilight Spiral Drifting</u>
+* Phantoms will no longer target you
+* While gliding with Elytra, press **Shift** to perform a spin attack and gain a forward boost [15s cooldown, reduced to 7s at night]
+* While gliding with Elytra, passing close to a block will automatically trigger a spin attack and give you an impulse
+
+**Notes:** The spin attack can damage and knock back nearby mobs when activated
+</details>
+
