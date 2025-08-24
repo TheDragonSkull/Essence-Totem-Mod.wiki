@@ -559,3 +559,22 @@
 * If hit by a ranged attack, you have a 1/3 chance of shooting a Large Fireball at the attacker and getting the Regen effect for 10s
 </details>
 
+<details>
+  <summary>Guardian</summary>
+  
+  <u>Gaze of the Deep</u>
+* Get a 25% damage reduction from the mob/player you are looking at, or a 50% damage reduction if underwater
+* When hit, have a 25% chance of refilling the air supply if underwater
+</details>
+
+<details>
+  <summary>Hoglin</summary>
+  
+  <u>Savage Slam</u>
+* Hoglins will no longer target you
+* Get knockback resistance [0.6x]
+* When melee attacking, have a 1/3 chance of knocking the target upward
+
+**Notes:** The upward launch effect is reduced or negated depending on the target’s knockback resistance
+</details>
+
