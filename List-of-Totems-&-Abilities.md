@@ -578,3 +578,13 @@
 **Notes:** The upward launch effect is reduced or negated depending on the target’s knockback resistance
 </details>
 
+<details>
+  <summary>Husk</summary>
+  
+  <u>Scorched Salvation</u>
+* Prevent starvation
+* If you die by a fire-ralated cause, revive with half a heart, but the essence of the totem will be consumed
+
+**Notes:** Your hunger will still decrease, but it will never drop below 1 shank
+</details>
+
