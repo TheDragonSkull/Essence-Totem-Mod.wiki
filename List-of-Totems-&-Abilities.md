@@ -588,3 +588,13 @@
 **Notes:** Your hunger will still decrease, but it will never drop below 1
 </details>
 
+<details>
+  <summary>Magma Cube</summary>
+  
+  <u>Igneous Elastic Body</u>
+* 1/3 chance of setting any mob/player on fire on contact with the body (hitbox collision)
+* Bounce on the ground like you have a slime block on your feet, preventing fall damage from any height; however, you will take half a heart of damage every bounce. Crouching when landing will prevent the bounce and you will take the full fall damage
+
+**Notes:** The distance of every bounce depends on the initial heaight from where you fell
+</details>
+
