@@ -685,3 +685,15 @@
 
 **Notes:** Charging faster means you can release arrows sooner while still reaching the same power, distance and damage as a normal fully charged shot.
 </details>
+
+<details>
+  <summary>Vindicator</summary>
+  
+  <u>Ravaging Axe</u>
+* Ravagers will no longer target you
+* Be able to ride and control ravagers [Only walk]
+* While riding a ravager, get a 1.5x damage multiplier to any axe
+* While holding an axe in the main hand, and if a mob/player is within a 6 block radius from you, gain **Movement Speed II**
+
+**Notes:** While this totem is equipped, an illager nose will be rendered on the player model
+</details>
