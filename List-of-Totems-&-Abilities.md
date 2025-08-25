@@ -637,3 +637,14 @@
 **Notes:** While this totem is equipped, an illager nose will be rendered on the player model
 </details>
 
+<details>
+  <summary>Shulker</summary>
+  
+  <u>Armored Skin</u>
+* While sneaking (Shift), gain **Super Armor**:  
+  * Incoming damage reduced to 20% (0.2x multiplier)  
+  * Arrows are deflected  
+  * Cannot move or attack while in this state  
+* If melee attacked while sneaking, 20% chance of inflicting **Levitation (5s)** on the attacker
+</details>
+
