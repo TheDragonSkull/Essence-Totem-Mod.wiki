@@ -707,3 +707,10 @@
 
 **Notes:** The Wither effect can be applied multiple times on the same target, prolonging its duration
 </details>
+
+<details>
+  <summary>Zombie</summary>
+  
+  <u>Zombie Recall</u>
+* If killed by a mob/player, revive with half a heart, but the essence of the totem will be consumed
+</details>
