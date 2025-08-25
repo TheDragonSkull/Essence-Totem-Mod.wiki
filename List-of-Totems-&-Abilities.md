@@ -714,3 +714,5 @@
   <u>Zombie Recall</u>
 * If killed by a mob/player, revive with half a heart, but the essence of the totem will be consumed
 </details>
+
+# SPECIAL MOBS:
