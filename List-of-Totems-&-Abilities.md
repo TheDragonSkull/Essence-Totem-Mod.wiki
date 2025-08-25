@@ -511,7 +511,7 @@
   <summary>Blaze</summary>
   
   <u>Infernal Drift</u>
-* Crouch while in the air to start levitating upwards
+* Crouch while in the air to start levitating
 * Have a 20% chance of setting on fire a mob/player for 5s when attacking with the empty hand
 
 **Notes:** You cannot move while levitating
