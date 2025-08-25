@@ -656,3 +656,12 @@
 * When attacked, have a 1/5 chance of calling 2 silverfish to help you, emerging from the attacker's feet and targeting it
 </details>
 
+<details>
+  <summary>Skeleton</summary>
+  
+  <u>Bone Quiver</u>
+* Arrows charge 75% faster when using a bow
+
+**Notes:** Charging faster means you can release arrows sooner while still reaching the same power, distance and damage as a normal fully charged shot.
+</details>
+
