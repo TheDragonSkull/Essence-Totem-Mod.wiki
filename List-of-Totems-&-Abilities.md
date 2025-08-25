@@ -597,7 +597,7 @@
 * 1/3 chance of setting any mob/player on fire on contact with the body (hitbox collision)
 * Bounce on the ground like you have a slime block on your feet, preventing fall damage from any height; however, you will take half a heart of damage every bounce. Crouching when landing will prevent the bounce and you will take the full fall damage
 
-**Notes:** The distance of every bounce depends on the initial heaight from where you fell
+**Notes:** The distance of every bounce depends on the initial height from where you fell
 </details>
 
 <details>
@@ -665,3 +665,12 @@
 **Notes:** Charging faster means you can release arrows sooner while still reaching the same power, distance and damage as a normal fully charged shot.
 </details>
 
+<details>
+  <summary>Slime</summary>
+  
+  <u>Elastic Body</u>
+* 25% chance of absorbing a melee hit, completely blocking its damage
+* Bounce on the ground like you have a slime block on your feet, preventing fall damage from any height; however, you will take half a heart of damage every bounce. Crouching when landing will prevent the bounce and you will take the full fall damage
+
+**Notes:** The distance of every bounce depends on the initial height from where you fell. When absorbing a hit, you will be pushed away
+</details>
