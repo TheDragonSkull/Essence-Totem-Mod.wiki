@@ -641,7 +641,7 @@
   <summary>Shulker</summary>
   
   <u>Armored Skin</u>
-* While sneaking, gain **Super Armor**:  
+* While crouching, gain **Super Armor**:  
   * Incoming damage reduced to 20% (0.2x multiplier)  
   * Arrows are deflected  
   * Cannot move or attack while in this state  
