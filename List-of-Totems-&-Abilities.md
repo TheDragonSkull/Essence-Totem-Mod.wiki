@@ -321,7 +321,7 @@
 
   </details>
 
-**Notes:** While this totem is equipped, a villager nose will be rendered on the player
+**Notes:** While this totem is equipped, a villager nose will be rendered on the player model
 </details>
 
 # NEUTRAL MOBS:
@@ -550,6 +550,8 @@
 * Vexes and Ravagers will no longer target you
 * If hit by a melee attack, you have a 1/6 chance of summoning a Vex targeting the attacker  
 * If hit by a ranged attack, you have a 1/3 chance of summoning Evoker Fangs at the attacker’s feet
+
+**Notes:** While this totem is equipped, an illager nose will be rendered on the player model
 </details>
 
 <details>
@@ -622,5 +624,16 @@
   * Below 50% health, also deal **double damage**  
 
 **Notes:** Disarming causes the target’s weapon to drop. Attack speed means that you can do the strong attack faster.
+</details>
+
+<details>
+  <summary>Pillager</summary>
+  
+  <u>Beastmaster's Wrath</u>
+* Ravagers will no longer target you
+* Be able to ride and control ravagers [Only walk]
+* When riding a ravager, get a 1.5x damage multiplier to the crossbow
+
+**Notes:** While this totem is equipped, an illager nose will be rendered on the player model
 </details>
 
