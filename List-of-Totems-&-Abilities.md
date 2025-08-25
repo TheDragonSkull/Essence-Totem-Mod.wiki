@@ -621,6 +621,6 @@
   * Below 50% health, gain **+50% attack speed** instead of +20%  
   * Below 50% health, also deal **double damage**  
 
-**Notes:** Disarming causes the target’s weapon to drop. Attack speed bonuse only apply while holding an axe and means that you can do the strong attack faster.
+**Notes:** Disarming causes the target’s weapon to drop. Attack speed means that you can do the strong attack faster.
 </details>
 
