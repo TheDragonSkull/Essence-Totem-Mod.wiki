@@ -705,5 +705,5 @@
 * 50% damage reduction from any fire source and **Wither effect**
 * While using a sword, have a 20% chance of applying the **Wither effect** for 5s
 
-**Notes:** The Wither effect stacks its duration if applied multiple times
+**Notes:** The Wither effect can be applied multiple times on the same target, prolonging its duration
 </details>
