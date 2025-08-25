@@ -674,3 +674,14 @@
 
 **Notes:** The distance of every bounce depends on the initial height from where you fell. When absorbing a hit, you will be pushed away
 </details>
+
+<details>
+  <summary>Stray</summary>
+  
+  <u>Freezing Bone Quiver</u>
+* Arrows charge 75% faster when using a bow
+* Immunity to freezing
+* When shooting with the bow/crossbow, have a 1/3 chance of replacing a normal arrow with a **Tipped Arrow of Slowness**
+
+**Notes:** Charging faster means you can release arrows sooner while still reaching the same power, distance and damage as a normal fully charged shot.
+</details>
