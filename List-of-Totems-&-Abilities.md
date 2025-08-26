@@ -552,6 +552,8 @@
 * If hit by a ranged attack, you have a 1/3 chance of summoning Evoker Fangs at the attacker’s feet
 
 **Notes:** While this totem is equipped, an illager nose will be rendered on the player model
+
+**[TRANSFORM]** When this totem is on the ground, surrounded by 12 bookshelves that are 3 or less blocks distance from the totem, it will transform into the **Illusioner Totem** after 5 seconds
 </details>
 
 <details>
@@ -565,7 +567,7 @@
   <summary>Guardian</summary>
   
   <u>Gaze of the Deep</u>
-* Get a 25% damage reduction from the mob/player you are looking at, or a 50% damage reduction if underwater
+* Get a 25% damage reduction from the mob/player you are looking at when being hit, or a 50% damage reduction if underwater
 * When hit, have a 25% chance of refilling the air supply if underwater
 </details>
 
@@ -635,6 +637,8 @@
 * When riding a ravager, get a 1.5x damage multiplier to the crossbow
 
 **Notes:** While this totem is equipped, an illager nose will be rendered on the player model
+
+**[TRANSFORM]** When this totem is on the ground, surrounded by 12 bookshelves that are 3 or less blocks distance from the totem, it will transform into the **Illusioner Totem** after 5 seconds
 </details>
 
 <details>
@@ -696,6 +700,8 @@
 * While holding an axe in the main hand, and if a mob/player is within a 6 block radius from you, gain **Movement Speed II**
 
 **Notes:** While this totem is equipped, an illager nose will be rendered on the player model
+
+**[TRANSFORM]** When this totem is on the ground, surrounded by 12 bookshelves that are 3 or less blocks distance from the totem, it will transform into the **Illusioner Totem** after 5 seconds
 </details>
 
 <details>
@@ -716,3 +722,13 @@
 </details>
 
 # SPECIAL MOBS:
+
+<details>
+  <summary>Elder Guardian</summary>
+  
+  <u>Ominous Look</u>
+* Get a 25% damage reduction from the mob/player you are looking at when being hit, or a 50% damage reduction if underwater
+* No underwater mining speed penalty
+
+**Notes:** The underwater mining speed is practically the same as on land
+</details>
