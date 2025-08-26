@@ -732,3 +732,17 @@
 
 **Notes:** The underwater mining speed is practically the same as on land
 </details>
+
+<details>
+  <summary>Illusioner</summary>
+  
+  <u>Mirrorveil Charm</u>
+* Walk over water as if it were solid ground
+* When receiving damage, there is a 20% chance to trigger one of the following illusions:
+  * Phantom Burst → release a cloud of particles, knocking back enemies and applying Blindness I and Slowness II for 10s (plus Glowing if ranged)
+  * Smoke Bomb → vanish in a puff of smoke, gaining Invisibility for 5s
+  * Decoy → summon a temporary illusion that distracts the attacker, lasting 30s or until hit 3 times
+
+**Notes:** Only one of the three effects is chosen per trigger, at random.\
+ Obtained by dropping a **Vindicator, Evoker, or Pillager Totem** and surrounding it with 12 bookshelves that are 3 or less blocks radius from the totem
+</details>
