@@ -553,7 +553,7 @@
 
 **Notes:** While this totem is equipped, an illager nose will be rendered on the player model
 
-**[TRANSFORM]** When this totem is on the ground, surrounded by 12 bookshelves that are 3 or less blocks distance from the totem, it will transform into the **Illusioner Totem** after 5 seconds
+**[TRANSFORM]** When this totem is on the ground, surrounded by 12 bookshelves that are 3 or less blocks radius from the totem, it will transform into the **Illusioner Totem** after 5 seconds
 </details>
 
 <details>
@@ -638,7 +638,7 @@
 
 **Notes:** While this totem is equipped, an illager nose will be rendered on the player model
 
-**[TRANSFORM]** When this totem is on the ground, surrounded by 12 bookshelves that are 3 or less blocks distance from the totem, it will transform into the **Illusioner Totem** after 5 seconds
+**[TRANSFORM]** When this totem is on the ground, surrounded by 12 bookshelves that are 3 or less blocks radius from the totem, it will transform into the **Illusioner Totem** after 5 seconds
 </details>
 
 <details>
@@ -701,7 +701,7 @@
 
 **Notes:** While this totem is equipped, an illager nose will be rendered on the player model
 
-**[TRANSFORM]** When this totem is on the ground, surrounded by 12 bookshelves that are 3 or less blocks distance from the totem, it will transform into the **Illusioner Totem** after 5 seconds
+**[TRANSFORM]** When this totem is on the ground, surrounded by 12 bookshelves that are 3 or less blocks radius from the totem, it will transform into the **Illusioner Totem** after 5 seconds
 </details>
 
 <details>
