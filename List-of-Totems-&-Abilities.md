@@ -753,7 +753,7 @@
   <u>Steelbound</u>
 * When melee attacking, have a chance of hurling the target into the air (effectiveness depends on the target’s knockback resistance)
 * Consuming an Iron Ingot restores half a heart
-* Chance to block an incoming melee hit. When this happens, a cracking overlay appears, marking you for 5 seconds; during this time, you will be vulnerable and the next hit (from any source) will deal double damage.
+* Chance to block an incoming melee hit. When this happens, a cracking overlay appears, marking you for 5 seconds; during this time, the next hit (from any source) will deal double damage.
 
 **Notes:** While this totem is equipped, an Iron Golem nose will be rendered on the player model\
 The cracked overlay is a visual indicator showing you are vulnerable to the next attack
