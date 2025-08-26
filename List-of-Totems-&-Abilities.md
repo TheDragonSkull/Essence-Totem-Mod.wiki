@@ -755,6 +755,6 @@
 * Consuming an Iron Ingot restores half a heart
 * 25% chance to block an incoming melee hit. When this happens, a cracking overlay appears, marking you for 5 seconds; during this time, the next hit (from any source) will deal double damage.
 
-**Notes:** While this totem is equipped, an Iron Golem nose will be rendered on the player model\
+**Notes:** While this totem is equipped, an Iron Golem nose will be rendered on the player model.\
 The cracked overlay is a visual indicator showing you are vulnerable to the next attack
 </details>
