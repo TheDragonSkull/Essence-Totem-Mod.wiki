@@ -743,6 +743,18 @@
   * Smoke Bomb → vanish in a puff of smoke, gaining Invisibility for 5s
   * Decoy → summon a temporary illusion that distracts the attacker, lasting 30s or until hit 3 times
 
-**Notes:** Only one of the three effects is chosen per trigger, at random.\
+**Notes:** Only one of the three effects is chosen per trigger, at random\
  Obtained by dropping a **Vindicator, Evoker, or Pillager Totem** and surrounding it with 12 bookshelves that are 3 or less blocks radius from the totem
+</details>
+
+<details>
+  <summary>Iron Golem</summary>
+  
+  <u>Steelbound</u>
+* When melee attacking, have a chance of hurling the target into the air (effectiveness depends on the target’s knockback resistance)
+* Consuming an Iron Ingot restores half a heart
+* Chance to block an incoming melee hit. When this happens, a cracking overlay appears, marking you for 5 seconds; during this time, you will be vulnerable and the next hit (from any source) will deal double damage.
+
+**Notes:** While this totem is equipped, an Iron Golem nose will be rendered on the player model\
+The cracked overlay is a visual indicator showing you are vulnerable to the next attack
 </details>
