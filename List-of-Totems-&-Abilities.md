@@ -366,7 +366,7 @@
   <summary>Llama</summary>
   
   <u>Caravan Aura</u>
-* Every 5 seconds, spit at the closest enemy that is targeting you; the spit deals one heart damage
+* Every 5 seconds, spit at the closest enemy that is targeting you within a 10-block radius; the spit deals one heart damage
 * When on land, make all passive land mobs within a 5 block radius follow you
 </details>
 
@@ -820,4 +820,13 @@ The cracked overlay is a visual indicator showing you are vulnerable to the next
 
 **Notes:** Charging faster means you can release arrows sooner while still reaching the same power, distance and damage as a normal fully charged shot.\
 Obtained by being struck by a lightning bolt while having the **horse** totem equipped
+</details>
+
+<details>
+  <summary>Snow Golem</summary>
+  
+  <u>Snowball Fight</u>
+* Immunity to freezing
+* Be able to walk over powder snow blocks
+* Every 2 seconds, throw a snowball at the closest enemy that is targeting you within a 10-block radius; the snowball only deals knockback
 </details>
