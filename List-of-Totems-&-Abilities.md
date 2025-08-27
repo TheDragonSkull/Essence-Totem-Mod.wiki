@@ -667,7 +667,7 @@
   <u>Bone Quiver</u>
 * Arrows charge 75% faster when using a bow
 
-**Notes:** Charging faster means you can release arrows sooner while still reaching the same power, distance and damage as a normal fully charged shot.
+**Notes:** Charging faster means you can release arrows sooner while still reaching the same power, distance and damage as a normal fully charged shot
 </details>
 
 <details>
@@ -808,4 +808,16 @@ The cracked overlay is a visual indicator showing you are vulnerable to the next
 * Sprint and tackle a mob/player to apply damage (1.5) and knockback
 * Get knockback resistance [0.5x]
 * When hit by a melee attack, have a 25% chance to unleash a roar that deals damage (3.0) and knocks back any mob/player within a 3-block radius
+</details>
+
+<details>
+  <summary>Skeleton Horse</summary>
+  
+  <u>Leaping Bone Quiver</u>
+* 1/3 chance of performing a horse kick when attacked from behind
+* When sprinting for 3 or more seconds straight, get a permanent Jump Boost II effect until you stop
+* Arrows charge 75% faster when using a bow
+
+**Notes:** Charging faster means you can release arrows sooner while still reaching the same power, distance and damage as a normal fully charged shot.\
+Obtained by being struck by a lightning bolt while having the **horse** totem equipped
 </details>
