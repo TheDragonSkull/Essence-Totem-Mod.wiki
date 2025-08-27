@@ -800,3 +800,12 @@ The cracked overlay is a visual indicator showing you are vulnerable to the next
 * When sprinting for 3 or more seconds straight, get a permanent Jump Boost II effect until you stop
 * Put a shulker box on the offhand to transfer inside it any item you pick up from the ground
 </details>
+
+<details>
+  <summary>Ravager</summary>
+  
+  <u>Sturdy Beast</u>
+* Sprint and tackle a mob/player to apply damage (1.5) and knockback
+* Get knockback resistance [0.5x]
+* When hit by a melee attack, have a 25% chance to unleash a roar that deals damage (3.0) and knocks back any mob within a 3-block radius
+</details>
