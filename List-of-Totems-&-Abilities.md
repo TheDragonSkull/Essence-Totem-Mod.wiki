@@ -838,7 +838,7 @@ Obtained by being struck by a lightning bolt while having the **horse** totem eq
   
   <u>Guild’s Favor</u>
 * Every 5 seconds, spit at the closest enemy that is targeting you within a 10-block radius; the spit deals one heart damage
-* When trading with a **Wandering Trader**, double the amount of items you get with each trade
+* When trading with a **Wandering Trader**, double the amount of items you get with each trade for no additional price
 
 **Notes:** If the inventory is full, the extra items will be dropped on the ground
 </details>
