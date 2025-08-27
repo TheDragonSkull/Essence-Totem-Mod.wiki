@@ -850,3 +850,14 @@ Obtained by being struck by a lightning bolt while having the **horse** totem eq
 * While sprinting, you can phase through walls that are only 1 block thick  
 * While sprinting, melee attacks have a 1/3 chance to deal critical damage (1.5x)
 </details>
+
+<details>
+  <summary>Wandering Trader</summary>
+  
+  <u>Llama Whisperer</u>
+* Llamas no longer spit at you when angry  
+* Be able to ride and control llamas (when saddled) [Only walk]
+* Consume emeralds (right-click) to get a random item from the wandering trader item pool
+
+**Notes:** If the inventory is full, the random item will be dropped on the ground
+</details>
