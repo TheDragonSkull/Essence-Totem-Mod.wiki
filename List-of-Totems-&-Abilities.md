@@ -502,7 +502,8 @@
 * Immunity to lightning strikes damage
 * When hit by a mob/player, have a 10% chance of summoning a zombified piglin near the attacker that will target it
 
-**Notes:** A visual lightning bolt will strike when the zombified piglin is summoned
+**Notes:** A visual lightning bolt will strike when the zombified piglin is summoned\
+ Can be obtained by being struck by a lightning bolt while having the **pig** totem equipped
 </details>
 
 # HOSTILE MOBS:
