@@ -758,3 +758,23 @@
 **Notes:** While this totem is equipped, an Iron Golem nose will be rendered on the player model.\
 The cracked overlay is a visual indicator showing you are vulnerable to the next attack
 </details>
+
+<details>
+  <summary>Red Mooshroom</summary>
+  
+  <u>Cleansing Feast</u>
+* 1/3 chance of instantly removing a harmful effect when applied
+* When eating food, have a 1/3 chance of filling +1 extra hunger point (if not full)
+
+**Notes:** The totem must be equipped when the effect is applied for this to work
+</details>
+
+<details>
+  <summary>Brown Mooshroom</summary>
+  
+  <u>Enriched Cleanse</u>
+* 1/3 chance of instantly removing a harmful effect when applied
+* When eating food, have a 1/3 chance of filling +1 extra saturation (if not full)
+
+**Notes:** The totem must be equipped when the effect is applied for this to work
+</details>
