@@ -807,5 +807,5 @@ The cracked overlay is a visual indicator showing you are vulnerable to the next
   <u>Sturdy Beast</u>
 * Sprint and tackle a mob/player to apply damage (1.5) and knockback
 * Get knockback resistance [0.5x]
-* When hit by a melee attack, have a 25% chance to unleash a roar that deals damage (3.0) and knocks back any mob within a 3-block radius
+* When hit by a melee attack, have a 25% chance to unleash a roar that deals damage (3.0) and knocks back any mob/player within a 3-block radius
 </details>
