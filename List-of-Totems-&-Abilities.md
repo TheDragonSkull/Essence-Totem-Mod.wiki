@@ -761,6 +761,18 @@ The cracked overlay is a visual indicator showing you are vulnerable to the next
 </details>
 
 <details>
+  <summary>Killer Bunny</summary>
+  
+  <u>Killing Frenzy</u>
+* Permanent Jump Boost (not the effect)
+* 10% chance of finding carrots, beetroots or potatoes from breaking grass and tall grass
+* WHen killing any mob, have a 25% chance of getting the **Movement Speed and Strength effects** for 15 seconds
+
+**Notes:** Obtained by having the **rabbit totem** equipped and killing any mob [1% chance]
+</details>
+
+
+<details>
   <summary>Red Mooshroom</summary>
   
   <u>Cleansing Feast</u>
