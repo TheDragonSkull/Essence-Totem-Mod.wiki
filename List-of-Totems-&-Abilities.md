@@ -842,3 +842,11 @@ Obtained by being struck by a lightning bolt while having the **horse** totem eq
 
 **Notes:** If the inventory is full, the extra items will be dropped on the ground
 </details>
+
+<details>
+  <summary>Vex</summary>
+  
+  <u>Spectral Stride</u>
+* While sprinting, you can phase through walls that are only 1 block thick  
+* While sprinting, melee attacks have a 1/3 chance to deal critical damage (1.5x)
+</details>
