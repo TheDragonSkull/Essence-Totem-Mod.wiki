@@ -778,3 +778,12 @@ The cracked overlay is a visual indicator showing you are vulnerable to the next
 
 **Notes:** The totem must be equipped when the effect is applied for this to work
 </details>
+
+<details>
+  <summary>Mule</summary>
+  
+  <u>Leaping Hauler</u>
+* 1/3 chance of performing a mule kick when attacked from behind
+* When sprinting for 3 or more seconds straight, get a permanent Jump Boost II effect until you stop
+* Put a shulker box on the offhand to transfer inside it any item you pick up from the ground
+</details>
