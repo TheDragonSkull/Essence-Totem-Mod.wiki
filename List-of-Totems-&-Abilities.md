@@ -828,5 +828,7 @@ Obtained by being struck by a lightning bolt while having the **horse** totem eq
   <u>Snowball Fight</u>
 * Immunity to freezing
 * Be able to walk over powder snow blocks
-* Every 2 seconds, throw a snowball at the closest enemy that is targeting you within a 10-block radius; the snowball only deals knockback
+* Every 2 seconds, throw a snowball at the closest enemy that is targeting you within a 10-block radius;
+
+**Notes:** The snowball only deals knockback
 </details>
