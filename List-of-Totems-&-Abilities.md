@@ -955,4 +955,22 @@ Healing applies even to players without the totem, as long as someone carrying i
 Flaps only reset once you land on the ground.
 </details>
 
+<details>
+  <summary>Wither</summary>
+  
+  <u>Withering Destruction</u>
+* Immunity to the Wither effect
+* Right-clicking with a **Wither Skeleton Skull**:  
+  * Shoots a black Wither Skull (30s cooldown)  
+  * 20% chance to instead fire a **Blue Wither Skull** (larger explosion radius + applies Wither II)
+  * Skulls that do not hit any target will **explode automatically after 5 seconds**
+* When below **50% HP**:  
+  * Automatically **deflects arrows and tridents**
+  * Displays a **dark energy armor overlay** around you as a visual indicator 
+
+**Notes:** Obtained by the conventional way but **only** after defeating the Wither for the first time.\
+The overlay effect is purely cosmetic but serves as a warning that deflection is active.\
+The right-click skull ability consumes no durability or items but still requires holding a Wither Skeleton Skull in hand
+</details>
+
 # ⚪ NON MOB:
