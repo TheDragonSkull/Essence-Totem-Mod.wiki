@@ -985,3 +985,19 @@ The right-click skull ability consumes no durability or items but still requires
 Even if there's a mob following or targeting you before equipping the totem, doing it will stop that behavior.\
 Press F5 ;)
 </details>
+
+<details>
+  <summary>Player</summary>
+  
+  <u>/cmd</u>
+* Simulate random **player-like commands** in specific situations:  
+  * **On death** → 10% chance to keep your inventory (as if `/gamerule keepInventory true`)
+  * **Falling into the void** (or fatal fall damage on solid blocks) → 1/6 chance to teleport back to the last safe block you stood on (as if `/tp`)
+  * **On login** → 5% chance to receive a cake (as if `/give`)
+  * **When catching a fish** → 25% chance to make it rain for 5 minutes (as if `/weather rain`) 
+  * **After 3+ days without sleep**, when using a bed during daytime → instantly turns night (as if `/time set night`) 
+  * **At nightfall** → 12.5% chance (1/8) to gain **Night Vision I** for 5 minutes (as if `/effect`)
+
+**Notes:** Obtained by the conventional way but **only** after beating the game for the first time **OR** by dying and reviving with a totem of undying while an **empty totem** is equipped
+
+</details>
