@@ -7,7 +7,7 @@
 > If you prefer the mystery and want to enjoy the surprise of discovering abilities while playing, you may want to **stop reading here**.  
 > Otherwise, continue below for the complete breakdown of all Totems and their powers.
 
-# PASSIVE MOBS:
+# 🟢 PASSIVE MOBS:
 
 <details>
   <summary>Allay</summary>
@@ -322,7 +322,7 @@
 **Notes:** While this totem is equipped, a villager nose will be rendered on the player model
 </details>
 
-# NEUTRAL MOBS:
+# 🟡 NEUTRAL MOBS:
 
 <details>
   <summary>Bee</summary>
@@ -504,7 +504,7 @@
  Can be obtained by being struck by a lightning bolt while having the **pig** totem equipped
 </details>
 
-# HOSTILE MOBS:
+# 🔴 HOSTILE MOBS:
 
 <details>
   <summary>Blaze</summary>
@@ -720,7 +720,7 @@
 * If killed by a mob/player, revive with half a heart, but the essence of the totem will be consumed
 </details>
 
-# SPECIAL MOBS:
+# 🔵 SPECIAL MOBS:
 
 <details>
   <summary>Elder Guardian</summary>
@@ -935,4 +935,6 @@ While this totem is equipped, a Witch nose will be rendered on the player model
 **Notes:** While this totem is equipped, a zombie villager nose will be rendered on the player model
 </details>
 
-# BOSSES:
+# 🟣 BOSSES:
+
+# ⚪ NON MOB:
