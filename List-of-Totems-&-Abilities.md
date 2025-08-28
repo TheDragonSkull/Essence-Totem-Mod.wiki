@@ -889,5 +889,5 @@ Obtained by being struck by a lightning bolt while having the **horse** totem eq
 **Notes:** Only level I potions are used.\
 The witch-resistand damage sources are: magic, indirect magic, sonic boom, and thorns.\
 Potion drinking happens instantly and does not require carrying potions in your inventory.\
-Situational triggers mimic the way a witch naturally reacts to danger
+While this totem is equipped, a Witch nose will be rendered on the player model
 </details>
