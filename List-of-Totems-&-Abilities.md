@@ -914,3 +914,25 @@ While this totem is equipped, a Witch nose will be rendered on the player model
 
 **Notes:** Obtained by being hit by a zombie-like mob while having the **horse** totem equipped [5% chance]
 </details>
+
+<details>
+  <summary>Zombie Villager</summary>
+  
+  <u>Undead Scent of the Money</u>
+* If killed by a mob/player, revive with half a heart, but the essence of the totem will be consumed
+* Be able to detect any emerald-related blocks within a 20 block radius
+* If a valid block is in range, every 3 seconds a sound will play, with its pitch changing depending on your distance to the block
+
+  <details>
+    <summary><u>Blocks</u></summary>
+
+    * Emerald Block
+    * Emerald Ore
+    * Deepslate Emerald Ore
+
+  </details>
+
+**Notes:** While this totem is equipped, a zombie villager nose will be rendered on the player model
+</details>
+
+# BOSS:
