@@ -7,7 +7,7 @@
    * [Neutral](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/List-of-Totems-&-Abilities#neutral-mobs)
    * [Hostile](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/List-of-Totems-&-Abilities#hostile-mobs)
    * [Special](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/List-of-Totems-&-Abilities#special-mobs)
-   * [Bosses](???)
+   * [Bosses](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/List-of-Totems-&-Abilities#bosses)
    * [Non Mob](???)
 
 ## [Advancements](???)
