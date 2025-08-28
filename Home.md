@@ -10,3 +10,4 @@ Here you can find all the information about the totem, obtaining, advancements a
 
 ## Download
 
+<p>Some Markdown text with <span style="color:blue">some <em>blue</em> text</span>.</p>
