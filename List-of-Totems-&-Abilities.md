@@ -903,3 +903,14 @@ While this totem is equipped, a Witch nose will be rendered on the player model
 
 **Notes:** The upward launch effect is reduced or negated depending on the target’s knockback resistance
 </details>
+
+<details>
+  <summary>Zombie Horse</summary>
+  
+  <u>Undead Power Leap</u>
+* 1/3 chance of performing a horse kick when attacked from behind
+* When sprinting for 3 or more seconds straight, get a permanent Jump Boost II effect until you stop
+* If killed by a mob/player, revive with half a heart, but the essence of the totem will be consumed
+
+**Notes:** Obtained by being hit by a zombie-like mob while having the **horse** totem equipped [5% chance]
+</details>
