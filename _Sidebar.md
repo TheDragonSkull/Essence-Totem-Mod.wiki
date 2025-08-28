@@ -8,7 +8,7 @@
    * [Hostile](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/List-of-Totems-&-Abilities#-hostile-mobs)
    * [Special](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/List-of-Totems-&-Abilities#-special-mobs)
    * [Bosses](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/List-of-Totems-&-Abilities#-bosses)
-   * [Non Mob](???)
+   * [Non Mob](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/List-of-Totems-&-Abilities#-non-mob)
 ## [Advancements](???)
    * [Crown of Essence](???)
 
