@@ -937,4 +937,22 @@ While this totem is equipped, a Witch nose will be rendered on the player model
 
 # 🟣 BOSSES:
 
+<details>
+  <summary>Ender Dragon</summary>
+  
+  <u>Breath of the Void</u>
+* Standing within 5 blocks of an End Rod transforms it into a **Healing End Rod**:  
+  * Changes its texture and emits particles when active
+  * Grants **Regeneration** to all nearby players and tamed animals (radius 5)
+  * The effect activates as long as at least one player with the totem is within range
+* Be able to **flap up to 5 times** mid-air (like a double jump but five times)  
+  * If you already flapped 5 times, take no fall damage and if you also fall from ≥ 5 blocks height, create a pool of **Dragon’s Breath** upon impact (30s cooldown)
+* Immune to Dragon’s Breath damage.  
+
+**Notes:** Obtained by consuming the Dragon Egg with an **empty totem** (the egg disappears).\
+The Void Rod is a custom version of the End Rod, visually identical but with healing logic.\
+Healing applies even to players without the totem, as long as someone carrying it is nearby.\
+Flaps only reset once you land on the ground.
+</details>
+
 # ⚪ NON MOB:
