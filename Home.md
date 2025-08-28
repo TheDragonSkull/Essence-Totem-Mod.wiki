@@ -9,5 +9,3 @@ This mod adds a totem that lets you collect the essence of the mobs to gain spec
 Here you can find all the information about the totem, obtaining, advancements and more.
 
 ## Download
-
-<p>Some Markdown text with <span style="color:blue">some <em>blue</em> text</span>.</p>
