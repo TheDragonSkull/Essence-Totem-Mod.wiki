@@ -990,9 +990,9 @@ Press F5 ;)
   <summary>Player</summary>
   
   <u>/cmd</u>
-* Simulate random **player-like commands** in specific situations:  
+* Simulate **player-like commands** in specific situations:  
   * **On death** → 10% chance to keep your inventory (as if `/gamerule keepInventory true`)
-  * **Falling into the void** (or fatal fall damage on solid blocks) → 1/6 chance to teleport back to the last safe block you stood on (as if `/tp`)
+  * **If falling damage is lethal** (or if falling into the void) → 1/6 chance to teleport back to the last safe block you stood on (as if `/tp`)
   * **On login** → 5% chance to receive a cake (as if `/give`)
   * **When catching a fish** → 25% chance to make it rain for 5 minutes (as if `/weather rain`) 
   * **After 3+ days without sleep**, when using a bed during daytime → instantly turns night (as if `/time set night`) 
