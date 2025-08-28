@@ -873,3 +873,21 @@ Obtained by being struck by a lightning bolt while having the **horse** totem eq
   * Killing any mob/player resets your Anger  
   * A bossbar will display showing your current Anger level  
 </details>
+
+<details>
+  <summary>Witch</summary>
+  
+  <u>Coven's Blessing</u>
+* Untamed cats will no longer run away from you  
+* Take **25% less damage** from witch-resistant damage sources (0.75×)
+* When damaged, you have a chance to instinctively consume a potion depending on the situation:
+  * Taking drowning damage → 5% chance to gain Water Breathing (20s)  
+  * Taking fire damage → 4% chance to gain Fire Resistance (20s)  
+  * When below 50% health and hit by a melee attack → 10% chance to gain Regeneration I (20s)  
+  * When below 50% health and hit by a ranged attack → ~16% chance to gain Swiftness I (20s)
+
+**Notes:** Only level I potions are used.\ 
+The witch-resistand damage sources are: magic, indirect magic, sonic boom, and thorns.\
+Potion drinking happens instantly and does not require carrying potions in your inventory.\
+Situational triggers mimic the way a witch naturally reacts to danger
+</details>
