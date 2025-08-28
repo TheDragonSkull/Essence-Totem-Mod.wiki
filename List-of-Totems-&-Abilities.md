@@ -981,7 +981,7 @@ The right-click skull ability consumes no durability or items but still requires
   <u>Soulless Entity</u>
 * You will become still as a rock, but every mob will ignore you
 
-**Notes:** Becoming still means no moving, looking around, attacking, etc...
+**Notes:** Becoming still means no moving, looking around, attacking, etc...\
 Even if there's a mob following or targeting you before equipping the totem, doing it will stop that behavior.\
 Press F5 ;)
 </details>
