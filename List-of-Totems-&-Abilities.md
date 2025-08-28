@@ -29,9 +29,7 @@
   <summary>Bat</summary>
   
   <u>Shadow Pulse</u>
-* Press Shift to apply glowing to any mob in a 15 block radius. In night you also gain invisibility while crouching
-
-**Notes:** It applies glowing to players except the one using the ability and every player can see the mobs glowing, even if not using the ability themselves
+* Crouch to apply glowing to any mob in a 15 block radius (visible to every player). In night you also gain invisibility while crouching
 </details>
 
 <details>
@@ -860,4 +858,18 @@ Obtained by being struck by a lightning bolt while having the **horse** totem eq
 * Consume emeralds (right-click) to get a random item from the wandering trader item pool
 
 **Notes:** If the inventory is full, the random item will be dropped on the ground
+</details>
+
+<details>
+  <summary>Warden</summary>
+  
+  <u>Rage Pulse</u>
+* While crouching, you gain Blindness but all entities within 15 blocks are inflicted with Glowing (visible to every player)  
+* When damaged by a mob/player, you start building **Anger**:  
+  * The first time you are hit, you gain 1 Anger  
+  * Each subsequent hit adds +1 Anger (up to a maximum of 10)  
+  * Every 10 seconds, you passively gain +1 Anger (up to a maximum of 10)  
+  * For every level of Anger, your attack damage and defense are multiplied by 1.2x
+  * Killing any mob/player resets your Anger  
+  * A bossbar will display showing your current Anger level  
 </details>
