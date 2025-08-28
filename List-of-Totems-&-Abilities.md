@@ -886,7 +886,7 @@ Obtained by being struck by a lightning bolt while having the **horse** totem eq
   * When below 50% health and hit by a melee attack → 10% chance to gain Regeneration I (20s)  
   * When below 50% health and hit by a ranged attack → ~16% chance to gain Swiftness I (20s)
 
-**Notes:** Only level I potions are used.\ 
+**Notes:** Only level I potions are used.\
 The witch-resistand damage sources are: magic, indirect magic, sonic boom, and thorns.\
 Potion drinking happens instantly and does not require carrying potions in your inventory.\
 Situational triggers mimic the way a witch naturally reacts to danger
