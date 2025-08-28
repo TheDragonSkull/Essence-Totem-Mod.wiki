@@ -891,3 +891,15 @@ The witch-resistand damage sources are: magic, indirect magic, sonic boom, and t
 Potion drinking happens instantly and does not require carrying potions in your inventory.\
 While this totem is equipped, a Witch nose will be rendered on the player model
 </details>
+
+<details>
+  <summary>Zoglin</summary>
+  
+  <u>Hell's Savage Slam</u>
+* Zoglins will no longer target you
+* Get knockback resistance [0.6x]
+* When melee attacking, have a 1/3 chance of knocking the target upward
+* When hit by a mob/player, have a 1/8 chance of summoning a zoglin near the attacker that will target it
+
+**Notes:** The upward launch effect is reduced or negated depending on the target’s knockback resistance
+</details>
