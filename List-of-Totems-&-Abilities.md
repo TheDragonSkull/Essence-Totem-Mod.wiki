@@ -935,4 +935,4 @@ While this totem is equipped, a Witch nose will be rendered on the player model
 **Notes:** While this totem is equipped, a zombie villager nose will be rendered on the player model
 </details>
 
-# BOSS:
+# BOSSES:
