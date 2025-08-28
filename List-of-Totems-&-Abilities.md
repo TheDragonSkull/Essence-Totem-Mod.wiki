@@ -943,7 +943,7 @@ While this totem is equipped, a Witch nose will be rendered on the player model
   <u>Breath of the Void</u>
 * Standing within 5 blocks of an End Rod transforms it into a **Healing End Rod**:  
   * Changes its texture and emits particles when active
-  * Grants **Regeneration** to all nearby players and tamed animals (radius 5)
+  * Grants **Regeneration I** to all nearby players and tamed animals (radius 5)
   * The effect activates as long as at least one player with the totem is within range
 * Be able to **flap up to 5 times** mid-air (like a double jump but five times)  
   * If you already flapped 5 times, take no fall damage and if you also fall from ≥ 5 blocks height, create a pool of **Dragon’s Breath** upon impact (30s cooldown)
