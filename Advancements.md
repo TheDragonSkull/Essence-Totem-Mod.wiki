@@ -15,15 +15,9 @@ AQUI ALGO TIPO [The mod also features a visual crown that allows you to show...]
 
 * Every **Totem of Essence** has its own advancement.
 * Each advancement is tied to the **mob** you obtained the essence from.
-* Advancements are grouped under this **six categories** of mobs:
-  - Passive
-  - Neutral
-  - Hostile
-  - Special
-  - Boss
-  - Non Mob
+* Advancements are grouped under this **six categories** of mobs and have a fixed amount of exp as reward:
 
-### Rewards
+### List of rewards [Individual Adv]
 
 | Category   | EXP Reward |
 |------------|------------|
@@ -34,15 +28,45 @@ AQUI ALGO TIPO [The mod also features a visual crown that allows you to show...]
 | Special    | +20 EXP    |
 | Boss       | +50 EXP    |
 
-
 ---
 
 ## 🗂 Category Advancements
 
 - There are **six category advancements**.  
 - **Unlock Condition:** Collect all the Totems within a specific category.  
-- **Purpose:** Encourages players to complete entire groups of mobs.  
-- **Rewards:** _(to be detailed later: exp / items)_
+- **Purpose:** Encourages players to complete entire groups of mobs.
+- Each completed category advancement will grant a gem for the **Crown of Essence**.
+
+### Rewards
+
+- **Passive (🟢 Green Gem)**  
+  * +100 EXP  
+  * 5 × Name Tag  
+  * 1 × Saddle  
+  * 1 × Diamond Horse Armor  
+
+- **Neutral (🟡 Yellow Gem)**  
+  * +100 EXP  
+  * 1 × Conduit  
+  * 1 × Random Screaming Goat Horn  
+
+- **Hostile (🔴 Red Gem)**  
+  * +100 EXP  
+  * 1 × Netherite Sword (Sharpness V)  
+
+- **Special (🔵 Blue Gem)**  
+  * +200 EXP  
+  * 1 × Snout Banner Pattern  
+  * 1 × Silence Armor Trim  
+
+- **Boss (🟣 Magenta Gem)**  
+  * +300 EXP  
+  * 5 × Enchanted Golden Apple  
+
+- **Non-Mob (⚪ White Gem)**  
+  * +300 EXP  
+  * 1 × Player Head  
+  * 5 × Bottle o' Enchanting  
 
 ---
 
@@ -50,7 +74,13 @@ AQUI ALGO TIPO [The mod also features a visual crown that allows you to show...]
 
 - The **final advancement** is unlocked once you obtain **every Totem of Essence** in the mod.  
 - **Purpose:** Serves as the ultimate challenge and completionist goal.  
-- **Rewards:** _(to be detailed later: exp / items)_
+
+### Rewards
+
+- +1000 EXP  
+- 64 × Bedrock  
+- 12 × End Portal Frame  
+- Crown visual changes from **Gold → Diamond**
 
 ---
 
@@ -64,6 +94,3 @@ The **Crown of Essence** is a special visual reward tied directly to the advance
 
 This crown acts as the **ultimate reward** for those who fully master the Essence Totem system.
 
----
-
-## In-Game Footage
