@@ -2,8 +2,7 @@
 
 The mod introduces a full **advancement system** that tracks your progress with the **Totem of Essence** and rewards you for collecting different essences.  
 This system serves both as a **guide** and as a **progression challenge** for completionists.  
-The mod also features a **visual Crown of Essence** that evolves as you unlock major milestones.  
-Each category advancement adds a **colored gem** to the crown, and completing all advancements upgrades its material from **gold** to **diamond**.
+The mod also features a **visual Crown of Essence** that evolves as you unlock major milestones. (Details in the corresponding section)
 
 ## 🌱 Starting Advancement:
 
