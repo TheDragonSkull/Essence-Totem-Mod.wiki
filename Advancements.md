@@ -91,8 +91,25 @@ Each category advancement adds a **colored gem** to the crown, and completing al
 The **Crown of Essence** is a special visual reward tied directly to the advancement system.  
 
 - **Unlock Condition:** Linked to completing advancement requirements.  
-- **Passive Effect:** _(details will be added later)_  
-- **Special Mechanics:** _(details will be added later)_  
 
 This crown acts as the **ultimate reward** for those who fully master the Essence Totem system.
 
+---
+
+### 🔹 Visual Render
+- The crown **renders automatically** whenever you have an **Essence Totem equipped** in the Curios slot.  
+- Its render can be **toggled on/off** via the cosmetics button of the Curios slot.  
+- The crown and its embedded **gems are visible to all players**, allowing you to proudly showcase your **progression** to friends and other players.  
+
+---
+
+### 🔹 Progression Gems
+- Each **Category Advancement** adds a unique **colored gem** to the crown.  
+- Gems have **no individual rewards**, but they represent your mastery over each type of mob essence.  
+- The final reward is obtained by completing **all Totems of Essence**, at which point the crown’s material upgrades from **gold** to **diamond**.  
+
+---
+
+### 🔹 Final Reward
+- Once you own the **Diamond Crown of Essence**, an additional passive power is unlocked:  
+  *Whenever you have an Essence Totem equipped, all **experience gained** is **doubled (x2).***
