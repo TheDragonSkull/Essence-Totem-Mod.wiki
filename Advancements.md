@@ -43,6 +43,8 @@ AQUI ALGO TIPO [The mod also features a visual crown that allows you to show...]
 - **Purpose:** Serves as the ultimate challenge and completionist goal.  
 - **Rewards:** _(to be detailed later: exp / items)_
 
+---
+
 ## 👑 Crown of Essence
 
 The **Crown of Essence** is a special visual reward tied directly to the advancement system.  
@@ -52,3 +54,7 @@ The **Crown of Essence** is a special visual reward tied directly to the advance
 - **Special Mechanics:** _(details will be added later)_  
 
 This crown acts as the **ultimate reward** for those who fully master the Essence Totem system.
+
+---
+
+## In-Game Footage
