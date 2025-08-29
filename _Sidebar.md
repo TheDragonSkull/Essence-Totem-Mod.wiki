@@ -10,6 +10,6 @@
    * [Bosses](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/List-of-Totems-&-Abilities#-bosses)
    * [Non Mob](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/List-of-Totems-&-Abilities#-non-mob)
 ## [Advancements](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/Advancements)
-   * [Crown of Essence](???)
+   * [Crown of Essence](https://github.com/TheDragonSkull/Essence-Totem-Mod/wiki/Advancements#-crown-of-essence)
 
 
