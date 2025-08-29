@@ -52,5 +52,3 @@ The **Crown of Essence** is a special visual reward tied directly to the advance
 - **Special Mechanics:** _(details will be added later)_  
 
 This crown acts as the **ultimate reward** for those who fully master the Essence Totem system.
-
----
