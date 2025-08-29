@@ -15,16 +15,25 @@ AQUI ALGO TIPO [The mod also features a visual crown that allows you to show...]
 
 * Every **Totem of Essence** has its own advancement.
 * Each advancement is tied to the **mob** you obtained the essence from.
-* Advancements are grouped under the **six categories** of mobs:
+* Advancements are grouped under this **six categories** of mobs:
   - Passive
+  - Neutral
   - Hostile
+  - Special
   - Boss
-  - Utility
-  - Nether
-  - End  
+  - Non Mob
 
-- **Rewards:** Each individual advancement grants a **fixed amount of experience**, depending on the category.  
-  _(Exact values will be added later.)_
+### Rewards
+
+| Category   | EXP Reward |
+|------------|------------|
+| Passive    | +10 EXP    |
+| Neutral    | +10 EXP    |
+| Hostile    | +10 EXP    |
+| Non-Mob    | +10 EXP    |
+| Special    | +20 EXP    |
+| Boss       | +50 EXP    |
+
 
 ---
 
