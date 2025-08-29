@@ -112,3 +112,5 @@ This crown acts as the **ultimate reward** for those who fully master the Essenc
 ### 🔹 Final Reward
 - Once you own the **Diamond Crown of Essence**, an additional passive power is unlocked:  
   *Whenever you have an Essence Totem equipped, all **experience gained** is **doubled (x2).***
+
+![Crown](https://github.com/user-attachments/assets/113914e3-85b3-4f70-b459-211d6bdde4ac)
