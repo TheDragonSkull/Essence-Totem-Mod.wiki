@@ -2,7 +2,8 @@
 
 The mod introduces a full **advancement system** that tracks your progress with the **Totem of Essence** and rewards you for collecting different essences.  
 This system serves both as a **guide** and as a **progression challenge** for completionists.  
-AQUI ALGO TIPO [The mod also features a visual crown that allows you to show...]
+The mod also features a **visual Crown of Essence** that evolves as you unlock major milestones.  
+Each category advancement adds a **colored gem** to the crown, and completing all advancements upgrades its material from **gold** to **diamond**.
 
 ## 🌱 Starting Advancement:
 
@@ -15,6 +16,7 @@ AQUI ALGO TIPO [The mod also features a visual crown that allows you to show...]
 
 * Every **Totem of Essence** has its own advancement.
 * Each advancement is tied to the **mob** you obtained the essence from.
+* Some advancements are **closely related** (or "siblings") to others and are parented together.  
 * Advancements are grouped under this **six categories** of mobs and have a fixed amount of exp as reward:
 
 ### List of rewards [Individual Adv]
