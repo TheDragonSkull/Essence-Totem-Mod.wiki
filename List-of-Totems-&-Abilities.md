@@ -7,6 +7,43 @@
 > If you prefer the mystery and want to enjoy the surprise of discovering abilities while playing, you may want to **stop reading here**.  
 > Otherwise, continue below for the complete breakdown of all Totems and their powers.
 
+---
+
+## 🔀 Variants and Transformations
+
+You can also capture the **variants of certain mobs** (for example, color or type differences).  
+These appear as separate Essence Totems in the mod.
+ 
+Additionally, certain Totems can **transform into entirely new ones** if special conditions are met.  
+(Detailed requirements are explained in their individual sections)
+
+- **Variants** → Same base mob, but different form (e.g., frogs or foxes). _[Not every mob with variants is included in the mod]_
+
+  <details>
+    <summary><u>Variant List:</u></summary>
+  
+  * Fox / Snow Fox
+  * Temperate Frog / Warm Frog / Cold Frog
+  * Red Mooshroom / Brown Mooshroom
+  * Rabbit / Killer Bunny
+  </details>
+
+- **Transformations** → Certain Totems can evolve into another under special conditions (details are explained in their individual sections).
+
+  <details>
+    <summary><u>Transformable Totem List:</u></summary>
+  
+  * Pig -> Zombified Piglin
+  * Horse -> Skeleton Horse
+  * Horse -> Zombie Horse
+  * Rabbit -> Killer Bunny
+  * Evoker -> Illusioner
+  * Pillager -> Illusioner
+  * Vindicator -> Illusioner
+  </details>
+
+---
+
 # 🟢 PASSIVE MOBS:
 
 <details>
