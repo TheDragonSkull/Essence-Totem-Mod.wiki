@@ -10,4 +10,4 @@ Here you can find all the information about the totem, obtaining, advancements a
 
 ## Download
 
-[![CurseForge Version](https://cf.way2muchnoise.eu/versions/1337311.svg)](https://www.curseforge.com/minecraft/mc-mods/thedragons-vapes)
+[![CurseForge Version](https://cf.way2muchnoise.eu/versions/1337311.svg)](https://www.curseforge.com/minecraft/mc-mods/thedragons-essence-totem/files/all?page=1&pageSize=20)
