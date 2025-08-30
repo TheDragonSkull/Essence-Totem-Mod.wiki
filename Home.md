@@ -9,3 +9,5 @@ This mod adds a totem that lets you collect the essence of the mobs to gain spec
 Here you can find all the information about the totem, obtaining, advancements and more.
 
 ## Download
+
+[![CurseForge Version](https://cf.way2muchnoise.eu/versions/1337311.svg)](https://www.curseforge.com/minecraft/mc-mods/thedragons-vapes)
