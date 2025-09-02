@@ -11,3 +11,5 @@ Here you can find all the information about the totem, obtaining, advancements a
 ## Download
 
 [![CurseForge Version](https://cf.way2muchnoise.eu/versions/1337311.svg)](https://www.curseforge.com/minecraft/mc-mods/thedragons-essence-totem/files/all?page=1&pageSize=20)
+
+[![Modrinth Versions](https://img.shields.io/modrinth/v/eqvGpeIx?logo=modrinth&label=Version%3A%20&color=82ff80)](https://modrinth.com/mod/thedragons-essence-totem/versions) 
